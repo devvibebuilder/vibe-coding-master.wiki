@@ -6,7 +6,7 @@
 ### Guías por Lenguaje
 - [Uso con TypeScript/Node](TypeScript)
 - [Uso con Python/FastAPI](Python)
-- [Uso con Go/Rust](Poliglota)
+- [Uso con Go/Rust](Go)
 
 ### Tutoriales
 - [Primeros pasos (Onboarding)](Quick-Start)
